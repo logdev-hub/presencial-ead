@@ -1,5 +1,7 @@
 # Guia Presencial + EAD
 
+> **Tema:** Educação · [🌐 Abrir página](https://logdev-hub.github.io/presencial-ead/) · [👤 Perfil de Leandro Pereira](https://github.com/logdev-hub)
+
 Hub web estático para consulta e implantação de ofertas no formato **Presencial + EAD**, reunindo planos de curso, documentos de referência, FAQ comentada e um plano local de acompanhamento.
 
 ## Visão geral
